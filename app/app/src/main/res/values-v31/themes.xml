@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CppCraft" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF10131A</item>
+        <item name="android:statusBarColor">#FF10131A</item>
+        <item name="android:navigationBarColor">#FF10131A</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowSplashScreenBackground">#FF10131A</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+    </style>
+</resources>
