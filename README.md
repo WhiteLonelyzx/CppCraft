@@ -1,3 +1,12 @@
+## 下载
+
+两个下载源，任选其一：
+
+- **GitHub**：https://github.com/WhiteLonelyzx/CppCraft/releases
+- **备用（自建）**：https://lonixbox.xyz/mods/root/cppcraft/
+
+> 两处内容一致；GitHub 打不开时走备用。
+
 # C++ 工坊 (CppCraft)
 
 一个**完整运行在 Android 设备上**的 C++ 集成开发环境。第一次启动时自动下载并安装
